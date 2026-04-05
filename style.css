@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+table {
+    margin: 25px auto;
+    width: 90%;
+    border: 1px solid;
+    border-collapse: collapse;
+    background-color: rgb(244, 247, 247);
+}
+
+th,
+td {
+    border: 1px solid;
+    height: 50px;
+    min-width: 120px;
+}
+
+td:first-child {
+    padding: 0 15px;
+}
+
+.btn-delete {
+    background-color: red;
+
+}
+
+.btn-delete,
+.btn-save,
+.add {
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+.btn-save,
+.add {
+    background-color: green;
+}
+
+.input {
+    height: 30px;
+    margin: 0 15px;
+}
